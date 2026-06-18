@@ -1,42 +1,180 @@
 <!DOCTYPE html>
 <html lang="es">
-
-<!--Elemento <head> provee información general (metadatos) del documento, incluyendo título y enlaces a las hojas de estilos.-->
-
     <head>
         <meta charset="utf-8" />
-        <title>Nivel 2 Belluccia</title>
-
-        <!-- Estilos CSS (incluye Bootstrap)-->
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <title>Mundial 2026</title>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet" />
         <link href="css/styles.css" rel="stylesheet" />
     </head>
 
-
-    <!--El elemento <body> define el cuerpo del HTML, es decir, todo el contenido *visible* en una página web.-->
-
-    <body>
-
-        <!-- Portada-->
-        <header>
-
-            <div class="col-lg-6">
-
-                <!-- Texto de la portada-->
-
-                <h1>Del pantano al Pabellón 3</h1>
-
-                <p>Ubicada en Ciudad Universitaria, la FADU es casa de 7 carreras de grado y recibe a más de 22.000 estudiantes cada año.</p>
-
+    <body id="page-top" class="worldcup-page">
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top mundial-nav" id="mainNav">
+            <div class="container px-4 px-lg-5">
+                <a class="navbar-brand fw-black" href="#page-top"><i class="bi-trophy"></i> MUNDIAL 2026</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Abrir navegación">
+                    <i class="bi-list"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav ms-auto me-lg-4 my-3 my-lg-0">
+                        <li class="nav-item"><a class="nav-link me-lg-3" href="#inicio">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link me-lg-3" href="#datos">Datos</a></li>
+                        <li class="nav-item"><a class="nav-link me-lg-3" href="#jugadores">Jugadores</a></li>
+                        <li class="nav-item"><a class="nav-link me-lg-3" href="#cuenta-regresiva">Cuenta regresiva</a></li>
+                    </ul>
+                    <a class="btn btn-worldcup" href="https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026" target="_blank" rel="noopener">
+                        <i class="bi-calendar-event"></i>
+                        Ver calendario
+                    </a>
+                </div>
             </div>
+        </nav>
 
-            <!-- Imagen de la portada-->
-
-            <img src="assets/img/imagen-1.jpg" alt="Imagen principal" width="408" height="229"/>
-
+        <header class="worldcup-hero" id="inicio">
+            <div class="hero-overlay"></div>
+            <div class="container px-4 px-lg-5 position-relative">
+                <p class="hero-kicker"><i class="bi-broadcast"></i> 48 selecciones · 3 países · 1 copa</p>
+                <h1>MUNDIAL 2026</h1>
+                <p class="hero-subtitle">La nueva era del fútbol comienza aquí.</p>
+                <div class="tech-strip" aria-hidden="true">
+                    <span><i class="bi-lightning-charge"></i> señal global</span>
+                    <span><i class="bi-bar-chart"></i> datos en vivo</span>
+                    <span><i class="bi-geo-alt"></i> sedes conectadas</span>
+                </div>
+            </div>
+            <a class="scroll-indicator" href="#impacto" aria-label="Ir a la siguiente sección">
+                <span></span>
+            </a>
         </header>
 
+        <aside class="impact-section" id="impacto">
+            <div class="container px-4 px-lg-5">
+                <div class="impact-lines">
+                    <div class="impact-intro">
+                        <i class="bi-trophy impact-icon" aria-hidden="true"></i>
+                        <p>Formato expandido</p>
+                    </div>
+                    <article class="impact-item">
+                        <strong>48</strong>
+                        <span>Selecciones</span>
+                    </article>
+                    <article class="impact-item">
+                        <strong>3</strong>
+                        <span>Países anfitriones</span>
+                    </article>
+                    <article class="impact-item">
+                        <strong>1</strong>
+                        <span>Copa</span>
+                    </article>
+                </div>
+            </div>
+        </aside>
+
+        <section class="stats-section" id="datos">
+            <div class="container px-4 px-lg-5">
+                <div class="section-heading">
+                    <p>Datos del torneo</p>
+                    <h2>Una copa con escala continental</h2>
+                </div>
+                <div class="stats-grid">
+                    <article class="stat-block">
+                        <i class="bi-globe stat-icon" aria-hidden="true"></i>
+                        <strong>48</strong>
+                        <span>Selecciones participantes</span>
+                    </article>
+                    <article class="stat-block">
+                        <i class="bi-geo-alt stat-icon" aria-hidden="true"></i>
+                        <strong>16</strong>
+                        <span>Estadios oficiales</span>
+                    </article>
+                    <article class="stat-block">
+                        <i class="bi-trophy stat-icon" aria-hidden="true"></i>
+                        <strong>104</strong>
+                        <span>Partidos programados</span>
+                    </article>
+                    <article class="stat-block">
+                        <i class="bi-broadcast stat-icon" aria-hidden="true"></i>
+                        <strong>3</strong>
+                        <span>Países anfitriones</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="players-section" id="jugadores">
+            <div class="container px-4 px-lg-5">
+                <div class="section-heading light">
+                    <p>Jugadores</p>
+                    <h2>Figuras para una campaña global</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <article class="player-card">
+                            <img src="assets/img/player-1.jpg" alt="Jugador de fútbol corriendo con energía" />
+                            <div class="player-info">
+                                <i class="bi-lightning-charge player-icon" aria-hidden="true"></i>
+                                <h3>Kylian Mbappé</h3>
+                                <p class="player-role">Delantero</p>
+                                <p>Velocidad y definición.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="player-card">
+                            <img src="assets/img/player-2.jpg" alt="Jugador de fútbol en acción ofensiva" />
+                            <div class="player-info">
+                                <i class="bi-broadcast player-icon" aria-hidden="true"></i>
+                                <h3>Erling Haaland</h3>
+                                <p class="player-role">Atacante</p>
+                                <p>Potencia y presencia ofensiva.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="player-card">
+                            <img src="assets/img/player-3.jpg" alt="Jugador de fútbol controlando la pelota" />
+                            <div class="player-info">
+                                <i class="bi-bar-chart player-icon" aria-hidden="true"></i>
+                                <h3>Jude Bellingham</h3>
+                                <p class="player-role">Mediocampista</p>
+                                <p>Visión y liderazgo.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="closing-section" id="cuenta-regresiva">
+            <div class="closing-overlay"></div>
+            <div class="container px-4 px-lg-5 position-relative">
+                <div class="closing-content">
+                    <h2>EL PRÓXIMO CAPÍTULO COMIENZA AQUÍ</h2>
+                    <p>El Mundial 2026 marcará el inicio de una nueva era para el fútbol global.</p>
+                    <a class="btn btn-worldcup" href="https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026" target="_blank" rel="noopener">
+                        <i class="bi-lightning-charge"></i>
+                        Descubrir más
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <footer class="worldcup-footer text-center py-5">
+            <div class="container px-4 px-lg-5">
+                <p>Mundial 2026 · La nueva era del fútbol</p>
+                <div class="footer-links">
+                    <a href="https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026" target="_blank" rel="noopener">Torneo</a>
+                    <a href="https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/teams" target="_blank" rel="noopener">Equipos</a>
+                    <a href="https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/matches" target="_blank" rel="noopener">Partidos</a>
+                </div>
+            </div>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="js/scripts.js"></script>
     </body>
-
 </html>
-
-
